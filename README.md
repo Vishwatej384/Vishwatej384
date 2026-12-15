@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/vishwatej-r-641229367/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
   <a href="https://leetcode.com/u/Vishwatej14/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-152B46?style=for-the-badge&amp;logo=leetcode"></a>
-  <a href="https://www.codechef.com/users/atrain_123"><img alt="CodeChef · atrain_123" src="https://img.shields.io/badge/CodeChef-atrain__123-64F3CE?style=for-the-badge&amp;logo=codechef&amp;logoColor=white&amp;labelColor=152B46"></a>
+  <a href="https://www.codechef.com/users/atrain_123"><img alt="CodeChef · 2 Star" src="https://img.shields.io/badge/CodeChef-2%20Star-1E7D22?style=for-the-badge&amp;logo=codechef&amp;logoColor=white&amp;labelColor=152B46"></a>
   <a href="https://github.com/Vishwatej384?tab=repositories"><img alt="Browse repositories" src="https://img.shields.io/badge/Repositories-152B46?style=for-the-badge&amp;logo=github"></a>
 </p>
 
@@ -114,7 +114,7 @@ These timings come from a warm, in-process benchmark. [Compare the results](http
 
 [**Vishwatej14 on LeetCode**](https://leetcode.com/u/Vishwatej14/) · [**atrain_123 on CodeChef**](https://www.codechef.com/users/atrain_123)
 
-**CodeChef** · 1,444 peak rating · 47 contests
+**⭐⭐ CodeChef 2-Star** · **1,444** peak rating · 47 contests
 
 [![LeetCode problem breakdown and submission heatmap for Vishwatej14](https://leetcard.jacoblin.cool/Vishwatej14?theme=dark&font=Ubuntu&ext=heatmap)](https://leetcode.com/u/Vishwatej14/)
 
