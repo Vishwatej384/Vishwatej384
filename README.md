@@ -7,7 +7,22 @@
   <a href="https://github.com/Vishwatej384?tab=repositories"><img alt="Browse repositories" src="https://img.shields.io/badge/Repositories-152B46?style=for-the-badge&amp;logo=github"></a>
 </p>
 
-Hi, I’m **R Vishwatej**. I build coding agents, search engines and full-stack apps. I like being able to follow a decision all the way back to the test, document or training example behind it.
+Hi, I’m **R Vishwatej**, an AI undergraduate in Hyderabad. I build full-stack apps, automate workflows with n8n and experiment with machine learning. I especially like making AI decisions visible, from the lines a coding agent edits to the examples a classifier picks.
+
+**B.Tech in Artificial Intelligence** · Koneru Lakshmaiah College of Engineering · Expected May 2028  
+**AI/ML Trainee** · IIIT Hyderabad · February–August 2026
+
+<details>
+<summary><strong>View my four certifications and earlier education</strong></summary>
+
+- **MongoDB** — Certified Developer Associate (Python)
+- **Salesforce** — Certified Agentforce Specialist
+- **NPTEL** — Python for Data Science
+- **Simplilearn** — Cybersecurity Fundamentals
+
+I studied mathematics, physics and chemistry at FIITJEE Junior College in Hyderabad and scored **95.4%** in Intermediate (2022–2024).
+
+</details>
 
 ## Skills in action
 
@@ -19,6 +34,30 @@ Hi, I’m **R Vishwatej**. I build coding agents, search engines and full-stack 
 | Vector search | NumPy, k-means++, HNSW, FastAPI | [MiniVec architecture](https://github.com/Vishwatej384/MiniVec/blob/main/docs/architecture.md) |
 | Full-stack development | React, TypeScript, Tailwind CSS, PostgreSQL, pgvector, Ollama | [Synapse document search](https://github.com/Vishwatej384/RAG-SECOND-BRAIN) |
 | Machine learning | Nearest neighbors, image classification, model evaluation | [DigitLab experiment](https://github.com/Vishwatej384/DigitLab) |
+| Automation | n8n, webhooks, API integrations | [ML workflow orchestrator](https://github.com/Vishwatej384/n8n-mlops-orchestrator) |
+| Web applications | Authentication, REST APIs, CRUD | [DevHub API Marketplace](https://github.com/Vishwatej384/devhub-api-marketplace) |
+
+<details>
+<summary><strong>Explore my full toolkit</strong></summary>
+
+- **Languages** · Python, Java, JavaScript, TypeScript, SQL
+- **AI and data** · Machine learning, NLP, data preprocessing, pandas, NumPy, scikit-learn
+- **Frontend** · HTML, CSS, React, Tailwind CSS
+- **Backend** · Spring Boot, FastAPI, Node.js, REST APIs
+- **Databases** · SQLite, PostgreSQL, MongoDB
+- **Development and automation** · Git, GitHub, Docker, Postman, n8n
+
+</details>
+
+<details>
+<summary><strong>Browse four more projects across desktop, web and mobile</strong></summary>
+
+- [Gesture Control](https://github.com/Vishwatej384/GESTURE_CONTROL) · Control volume with hand gestures.
+- [Smart Campus Ecosystem](https://github.com/Vishwatej384/Smart-Campus-Ecosystem) · Find campus events, clubs and lost items in one place.
+- **Dealwise** · Explore the [frontend](https://github.com/Vishwatej384/Dealwise/tree/main/frontend) or [backend](https://github.com/Vishwatej384/Dealwise/tree/main/backend).
+- [AppHack](https://github.com/Vishwatej384/AppHack) · Explore the web and mobile project.
+
+</details>
 
 ## Three challenges from my projects
 
